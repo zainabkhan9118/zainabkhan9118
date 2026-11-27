@@ -36,3 +36,4 @@ I build full-stack products across **web, data and AI** — from React and Next.
 <br />
 
 <a href="https://portfolio-taupe-six-23.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0A0A10?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/zainab-iqbal-3a0216241/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
